@@ -1,0 +1,28 @@
+/* =========================================================================
+   MOTUL — Police web client pour Brevo (méthode "Custom font")
+   -------------------------------------------------------------------------
+   1) Uploadez ce fichier CSS ET les 2 fichiers .woff2 (Graphik-Black.woff2,
+      Graphik-Light.woff2) sur votre serveur / CDN, dans la même arborescence
+      que ci-dessous (ou adaptez les chemins).
+   2) Remplacez "https://VOTRE-DOMAINE" par l'URL réelle de votre hébergement
+      dans les 2 règles @font-face ci-dessous.
+   3) Vérifiez que l'URL de CE fichier CSS est bien accessible publiquement,
+      par ex. : https://votredomaine.com/css/police-motul.css
+   4) Dans Brevo : éditeur email > Style > Text styles > Manage web fonts >
+      onglet "Custom font" > collez l'URL de ce fichier CSS > ajoutez la
+      police > définissez la police de secours (fallback), ex. Arial.
+   ========================================================================= */
+
+@font-face {
+  font-family: 'Graphik Black';
+  src: url('https://VOTRE-DOMAINE/fonts/Graphik-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Graphik Light';
+  src: url('https://VOTRE-DOMAINE/fonts/Graphik-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
